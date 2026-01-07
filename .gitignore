@@ -1,0 +1,20 @@
+.DS_Store
+.vscode/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+
+# Virtual Environments
+.venv/
+.venv*/
+env/
+venv/
+
+# C++ Build
+build/
+inference_cpp/build/
+
+# Large Files
+*.zip
+training_phyton/runs/
